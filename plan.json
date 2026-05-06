@@ -1,0 +1,44 @@
+{
+  "id": "P-0007",
+  "source_idea_id": "I-0046",
+  "name": "Spent 3 hours this week just following up with leads manually, there has to be a better way!!",
+  "problem": "Los usuarios pasan demasiado tiempo haciendo seguimientos manuales de leads, lo que reduce su productividad.",
+  "audience": "Profesionales de ventas y marketing que gestionan múltiples leads y necesitan optimizar su flujo de trabajo.",
+  "mvp": "Una herramienta que automatiza el seguimiento de leads mediante recordatorios y plantillas de correo personalizables.",
+  "stack": [
+    "Node.js",
+    "React",
+    "MongoDB"
+  ],
+  "roadmap": [
+    "Investigar las necesidades específicas de los usuarios a través de encuestas y entrevistas.",
+    "Desarrollar una versión básica de la herramienta con funcionalidades de seguimiento y recordatorios.",
+    "Lanzar el MVP y recopilar feedback para iterar y mejorar la herramienta."
+  ],
+  "risks": [
+    "Baja adopción por parte de los usuarios si no se resuelve el problema adecuadamente.",
+    "Competencia fuerte en el mercado de herramientas de productividad.",
+    "Dificultades técnicas en la integración con otras plataformas de CRM."
+  ],
+  "category": "productividad",
+  "priority": "alta",
+  "source": "reddit",
+  "status": "draft",
+  "notes": "",
+  "plan_generated_at": "2026-05-06T19:05:57.276225Z",
+  "build_generated_at": null,
+  "build_path": "",
+  "build_template": "",
+  "build_status": "not_built",
+  "audit_generated_at": null,
+  "audit_status": "",
+  "audit_summary": "",
+  "audit_report_path": "",
+  "llm_audit_generated_at": null,
+  "llm_audit_status": "",
+  "llm_audit_summary": "",
+  "llm_audit_report_path": "",
+  "llm_audit_model": "",
+  "created_at": "2026-05-06T19:05:48.072056Z",
+  "updated_at": "2026-05-06T19:05:57.276231Z"
+}
